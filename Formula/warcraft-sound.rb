@@ -1,8 +1,8 @@
 class WarcraftSound < Formula
   desc "Babylon Mode Warcraft III completion sounds for coding agents (zero daemons)"
   homepage "https://timail.github.io/warcraft-research-complete/"
-  url "https://github.com/timail/warcraft-research-complete/archive/refs/tags/v2.1.0.tar.gz"
-  sha256 "124a8e9015ba665c50721c52ee0d7f0a8ac983457cdc7bf74f153dba71b71154"
+  url "https://github.com/timail/warcraft-research-complete/archive/refs/tags/v2.2.0.tar.gz"
+  sha256 "8c02eae421813980cde356bb3fab766426e6f986f8f20b3b5714325a2b64b402"
   license "MIT"
 
   depends_on "python@3.13"
@@ -35,7 +35,7 @@ class WarcraftSound < Formula
 
   test do
     assert_match "Usage: warcraft-sound", shell_output("#{bin}/warcraft-sound --help")
-    assert_match "2.1.0", shell_output("#{bin}/warcraft-sound --version")
+    assert_match "2.2.0", shell_output("#{bin}/warcraft-sound --version")
     assert_match "Research complete", shell_output("#{bin}/warcraft-sound list")
   end
 end
