@@ -5,11 +5,11 @@ class WarcraftSound < Formula
   sha256 "124a8e9015ba665c50721c52ee0d7f0a8ac983457cdc7bf74f153dba71b71154"
   license "MIT"
 
-  depends_on "python@3.12"
+  depends_on "python@3.13"
 
   def install
     libexec.install "plugin.json", "hooks.json", "README.md", "LICENSE", "assets", "scripts", "skills", "adapters"
-    py = Formula["python@3.12"].opt_bin/"python3.12"
+    py = formula_opt_bin("python@3.13")/"python3.13"
     (bin/"warcraft-sound").write <<~SH
       #!/bin/sh
       PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.bun/bin:$PATH"
